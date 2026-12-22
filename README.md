@@ -369,22 +369,22 @@ try {
 ## Frequently Asked Questions
 
 <details>
-<summary><strong>Can I pass a plain array instead of a request object?</strong></summary>
+<summary><strong>Can I Pass a Plain Array Instead of a Request Object?</strong></summary>
 Yes. All client methods accept either the typed request object or a plain array with the same keys.
 </details>
 
 <details>
-<summary><strong>How do I look up my own public IP?</strong></summary>
+<summary><strong>How Do I Look Up My Own Public IP?</strong></summary>
 Call <code>lookupIpGeolocation()</code> with no <code>ip</code> value.
 </details>
 
 <details>
-<summary><strong>How do I get XML?</strong></summary>
+<summary><strong>How Do I Get XML?</strong></summary>
 Use the raw methods with <code>output =&gt; "xml"</code>.
 </details>
 
 <details>
-<summary><strong>How do I read bulk errors?</strong></summary>
+<summary><strong>How Do I Read Bulk Errors?</strong></summary>
 Check <code>$result-&gt;success</code>. Success items use <code>$result-&gt;data</code>. Error items use <code>$result-&gt;error-&gt;message</code>.
 </details>
 
